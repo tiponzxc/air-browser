@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 310" fill="none">
+  <defs>
+    <linearGradient id="trail" x1="230" y1="53" x2="37" y2="291" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#477eac"/><stop offset=".73" stop-color="#6b9bc5"/><stop offset="1" stop-color="#baddf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="250" y1="38" x2="306" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/><stop offset="1" stop-color="#b0d8fe"/>
+    </linearGradient>
+    <linearGradient id="crease" x1="268" y1="51" x2="283" y2="71" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2e70c7"/><stop offset="1" stop-color="#8abfff"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="300" y1="28" x2="316" y2="97" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/><stop offset="1" stop-color="#d5e9ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-.4" width="1.8" y="-.35" height="1.95">
+      <feDropShadow dx="1" dy="12" stdDeviation="9" flood-color="#2164b4" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <path d="M239 96C196 149 126 180 104 154C84 130 131 108 150 141C176 185 124 258 3 295" stroke="url(#trail)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 9"/>
+  <g filter="url(#shadow)" stroke-linejoin="round">
+    <path d="m191 36 141-19-85 50Z" fill="url(#wing)" stroke="white"/>
+    <path d="m247 67-1 42 86-92Z" fill="url(#crease)"/>
+    <path d="m246 109 18-36 18 11Z" fill="#3976bf"/>
+    <path d="m264 73 68-56-23 92Z" fill="url(#fold)" stroke="white"/>
+    <path d="m264 73 45 36" stroke="#cce4fe" stroke-width="1.6"/>
+  </g>
+</svg>

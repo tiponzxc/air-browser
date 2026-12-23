@@ -1,0 +1,28 @@
+Air Browser
+Copyright (c) 2026 tiponzxc. All rights reserved.
+
+PROPRIETARY SOFTWARE LICENSE / ПРОПРИЕТАРНАЯ ЛИЦЕНЗИЯ
+
+Автор оригинального кода и оформления Air Browser — tiponzxc.
+Пользователю разрешены установка, запуск и обновление браузера.
+Сторонние компоненты и фотографии распространяются на условиях их собственных
+лицензий. Настоящие ограничения на них не распространяются.
+
+В пределах, допускаемых законом, без письменного разрешения автора запрещается:
+1. Копировать, распространять, публиковать, продавать или иным образом
+   передавать Air Browser или его части третьим лицам.
+2. Изменять, декомпилировать, дизассемблировать, извлекать исходный код или
+   создавать производные продукты на основе Air Browser.
+3. Присваивать авторство, публиковать Air Browser или его части под своим
+   именем либо представлять его как собственный проект.
+
+Все прочие права на оригинальные материалы сохраняются за автором.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+English summary: You may install, use and update Air Browser. Where permitted
+by law, copying, redistribution, modification, reverse engineering or claiming
+authorship of the original work by tiponzxc is prohibited without written
+permission. Third-party components and images retain their own licenses.
