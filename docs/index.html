@@ -18,7 +18,7 @@
     <link rel="icon" href="assets/air.png" type="image/png">
     <link rel="preload" as="font" href="assets/inter.woff2" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <script src="site.js" defer></script>
+    <script src="site.js?v=5eed12f6ba" defer></script>
   </head>
   <body id="top">
     <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -50,7 +50,10 @@
 
         <figure class="preview wrap" id="themes" aria-label="Темы стартовой страницы Air Browser">
           <a class="screen" href="assets/azure.webp" target="_blank" rel="noopener" title="Открыть снимок в полном размере">
-            <img id="shot" src="assets/azure.webp" width="2030" height="1250" alt="Air Browser: тема «Лазурь», часы, поиск и быстрые ссылки на фоне бухты" fetchpriority="high">
+            <img id="shot" src="assets/azure.webp" width="2030" height="1250" fetchpriority="high"
+              srcset="assets/azure-800.webp 800w, assets/azure-1220.webp 1220w, assets/azure.webp 2030w"
+              sizes="(max-width: 800px) 92vw, (max-width: 1180px) 86vw, 996px"
+              alt="Air Browser: тема «Лазурь», часы, поиск и быстрые ссылки на фоне бухты">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m8 0h4v-4"/></svg>
           </a>
           <figcaption>

@@ -8,6 +8,8 @@ for (const link of themes) {
     event.preventDefault();
     for (const item of themes) item.removeAttribute("aria-current");
     link.setAttribute("aria-current", "true");
+    const base = link.href.replace(/\.webp$/, "");
+    image.srcset = `${base}-800.webp 800w, ${base}-1220.webp 1220w, ${link.href} 2030w`;
     image.src = preview.href = link.href;
     image.alt = `Air Browser: ${link.textContent}, ${link.dataset.alt}`;
   });
