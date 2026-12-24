@@ -161,6 +161,18 @@ h2 { text-align: center; font-weight: 660; font-size: clamp(34px, 3.5vw, 56px); 
 .columns svg { width: 37px; height: 37px; color: #116bd4; display: block; margin-bottom: 20px; }
 h3 { font-size: 23px; letter-spacing: -.028em; line-height: 1.25; font-weight: 650; }
 article p, details p { margin-top: 12px; color: var(--muted); line-height: 1.65; letter-spacing: -.01em; text-wrap: pretty; }
+.memory { margin-bottom: 108px; }
+.memory-lead { max-width: 660px; margin: 16px auto 0; text-align: center; color: var(--muted); font-size: 18px; line-height: 1.55; letter-spacing: -.012em; text-wrap: balance; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 42px; }
+.memory-card { display: flex; flex-direction: column; padding: 26px 24px; border-radius: 22px; border: 1px solid #e0ecf8; background: #f8fbff; min-width: 0; }
+.memory-card.air { color: #fff; border-color: transparent; background: linear-gradient(160deg, #2685ff, #0764e1 90%); box-shadow: 0 18px 40px -18px #0067d580; }
+.memory-card h3 { font-size: 19px; font-weight: 620; letter-spacing: -.02em; }
+.memory-value { margin-top: 18px; font-size: clamp(18px, 2vw, 27px); font-weight: 680; line-height: 1.15; letter-spacing: -.03em; color: var(--ink); }
+.memory-value small { font-size: .62em; font-weight: 600; letter-spacing: -.01em; }
+.memory-card.air .memory-value { color: #fff; }
+.memory-note { margin-top: 8px; font-size: 13.5px; line-height: 1.4; color: var(--muted); letter-spacing: -.005em; }
+.memory-card.air .memory-note { color: #dfeeff; }
+.memory-disclaimer { margin-top: 20px; text-align: center; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
 .install { background: linear-gradient(160deg, #f3f9ff, #e3f2ff); padding: 84px 0 60px; }
 .release-info { text-align: center; margin: 14px 0 36px; color: var(--muted); font-weight: 500; }
 .platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -211,6 +223,7 @@ footer a:nth-child(2) { margin-right: auto; }
   .brand { font-size: 19px; gap: 7px; }
   .header .brand img { width: 34px; height: 34px; }
   .columns { gap: 4%; }
+  .memory-grid { grid-template-columns: repeat(2, 1fr); }
   .platforms { gap: 16px; }
   .platforms article { padding: 24px; }
   .commands code { font-size: 13px; }
@@ -235,6 +248,9 @@ footer a:nth-child(2) { margin-right: auto; }
   .columns article { display: grid; grid-template-columns: 36px 1fr; column-gap: 20px; align-items: center; }
   .columns svg { margin: 0; width: 32px; height: 32px; }
   .columns p { grid-column: 2; margin-top: 6px; }
+  .memory { margin-bottom: 78px; }
+  .memory-grid { grid-template-columns: repeat(2, 1fr); margin-top: 30px; gap: 12px; }
+  .memory-card { padding: 22px 20px; }
   .install { padding: 62px 0 46px; }
   .install .wrap { max-width: 540px; }
   .platforms article { padding: 28px; }
@@ -260,6 +276,12 @@ footer a:nth-child(2) { margin-right: auto; }
   .columns { margin-top: 30px; }
   .columns article { column-gap: 12px; grid-template-columns: 31px 1fr; }
   .columns svg { width: 28px; height: 28px; }
+  .memory-lead { font-size: 15px; }
+  .memory-card { padding: 18px 14px; border-radius: 18px; }
+  .memory-card h3 { font-size: 16px; }
+  .memory-value { margin-top: 14px; font-size: 18px; }
+  .memory-note { font-size: 12px; }
+  .memory-disclaimer { font-size: 12.5px; text-align: left; }
   h3 { font-size: 21px; }
   .platforms article { padding: 22px; }
   .commands { align-items: flex-start; padding: 10px 4px 10px 12px; }
